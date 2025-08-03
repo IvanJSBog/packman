@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles/style.css">
+    <title>Pacman</title>
+</head>
+<body>
+    <div id="level-display">level 1</div>
+
+    <canvas id="canvas" width="420" height="500"></canvas>
+
+    <!-- Кнопка "Статистика", появляется после победы/поражения -->
+    <button id="show-stats-btn">📊 GAME statistics</button>
+
+    <!-- Popup со статистикой -->
+    <div id="stats-popup" class="hidden">
+        <div class="stats-content">
+            <button id="close-stats-btn">✖</button>
+
+            <div id="stats-list"></div>
+        </div>
+    </div>
+
+    <div style="display: none">
+        <img id='animation' src="./assets/animations.gif" alt="">
+        <img id="ghosts" src="./assets/ghost.png" alt="">
+    </div>
+    <script src="./utilities.js"></script>
+    <script src="./Ghost.js"></script>
+    <script src="./Pacman.js"></script>
+    <script src="./Game.js"></script>
+    <script src="./GameSessionManager.js"></script>
+</body>
+</html>
